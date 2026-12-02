@@ -1,0 +1,10 @@
+s1 = input("Enter a string: ")
+s2 = input("Enter another string: ")
+
+print("Concatenation:", s1 + s2)
+print("First Character:", s1[0])
+print("Slicing:", s1[0:3])
+print("Length:", len(s1))
+print("Uppercase:", s1.upper())
+print("Lowercase:", s1.lower())
+print("Reverse:", s1[::-1])
