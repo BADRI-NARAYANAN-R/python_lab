@@ -36,7 +36,6 @@ def list_operations():
         else:
             print("Invalid Choice")
 
-
 # TUPLE FUNCTION
 def tuple_operations():
     a = tuple(map(int, input("Enter tuple elements: ").split()))
@@ -76,7 +75,6 @@ def tuple_operations():
 
         a = tuple(b)
         print("Tuple:", a)
-
 
 # SET FUNCTION
 def set_operations():
@@ -119,7 +117,6 @@ def set_operations():
 
         else:
             print("Invalid Choice")
-
 
 # DICTIONARY FUNCTION
 def dictionary_operations():
@@ -172,7 +169,6 @@ def dictionary_operations():
 
         else:
             print("Invalid Choice")
-
 
 # MAIN MENU
 while True:
